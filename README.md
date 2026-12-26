@@ -2,8 +2,6 @@
 
 Website satu halaman untuk usaha cuci dan perawatan sepatu, dengan animasi yang mengikuti guliran (*scroll*).
 
-![Tampilan MaisonSole](docs/preview.png)
-
 ## Fitur
 - Huruf suede "BERSIH" yang dibilas air saat digulir (WebGL)
 - Animasi pembersihan sepasang sepatu
